@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SURF research case study on institutional generative-AI governance, academic integrity, and students' AI-giarism intentions.">
+<title>SURF Research | Sivan Bu</title>
+<style>
+:root{--ink:#182230;--muted:#5d6b7b;--line:#e3e9f0;--bg:#f6f8fb;--card:#fff;--accent:#365f91;--soft:#edf3f9;--purple:#59408e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1040px;margin:auto;padding:42px 24px 76px}a{color:var(--accent)}.back{font-weight:650;text-decoration:none}.hero{padding:38px 0;border-bottom:1px solid var(--line)}.eyebrow{font-size:.8rem;color:var(--accent);font-weight:750;letter-spacing:.12em;text-transform:uppercase}h1{font-size:clamp(2.25rem,5vw,3.5rem);line-height:1.12;letter-spacing:-.04em;margin:13px 0}.lead{max-width:850px;font-size:1.12rem;color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{background:var(--soft);color:#294e76;padding:6px 11px;border-radius:999px;font-size:.88rem}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.links a{display:inline-block;background:white;border:1px solid #cbd6e2;border-radius:8px;padding:9px 13px;text-decoration:none;font-weight:650}section{padding:30px 0 7px}h2{font-size:1.55rem;letter-spacing:-.025em;margin:0 0 14px}h3{font-size:1.08rem;margin:0 0 7px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:19px}.stat{font-size:2rem;font-weight:780;letter-spacing:-.04em;color:var(--accent)}.statlabel{font-size:.88rem;color:var(--muted)}.framework{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:stretch}.node{background:white;border:1px solid var(--line);border-radius:11px;padding:14px;text-align:center}.node strong{display:block}.arrow{color:var(--accent);font-size:1.3rem;text-align:center;align-self:center}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:white}table{border-collapse:collapse;width:100%;font-size:.94rem;min-width:600px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{background:var(--soft);font-weight:700}tr:last-child td{border-bottom:0}.status{font-weight:700}.yes{color:#23734d}.no{color:#687586}.caution{border-left:3px solid var(--purple);background:#f0edf7;padding:12px 15px;border-radius:0 8px 8px 0;color:#3f3558}.note{border-left:3px solid var(--accent);background:var(--soft);padding:12px 15px;border-radius:0 8px 8px 0;color:#344b64}ul{padding-left:22px}li{margin:6px 0}.role{background:white;border:1px solid var(--line);border-radius:12px;padding:19px}.role strong{color:var(--accent)}footer{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;color:var(--muted);font-size:.92rem}@media(max-width:700px){main{padding:28px 17px 56px}.grid{grid-template-columns:1fr}.framework{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}
+</style>
+</head>
+<body><main>
+<a class="back" href="./">← Back to portfolio</a>
+<header class="hero">
+<div class="eyebrow">SURF · Stata · Quantitative Research · Responsible AI</div>
+<h1>Institutional Governance and Students' AI-Giarism in Higher Education</h1>
+<p class="lead">A Fraud Triangle perspective on how students perceive institutional generative-AI governance, academic pressure, and intentions to engage in AI-related academic misconduct. This study examined whether formal governance signals translate into students' perceptions and behavioural intentions.</p>
+<div class="chips"><span class="chip">308 valid responses</span><span class="chip">8 constructs</span><span class="chip">33 questionnaire items</span><span class="chip">5-point Likert scale</span><span class="chip">Stata</span></div>
+<div class="links"><a href="https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/surf-ai-governance">Research summary on GitHub</a><a href="https://github.com/Sivan-Bu/Sivan-Bu">GitHub profile</a></div>
+</header>
+<section><h2>Research at a glance</h2><div class="grid">
+<article class="card"><div class="stat">308</div><div class="statlabel">Valid university-student responses</div></article>
+<article class="card"><div class="stat">53.8%</div><div class="statlabel">Variance in AI-giarism intention explained by the final model</div></article>
+<article class="card"><div class="stat">10,000</div><div class="statlabel">Bootstrap resamples used in the mediation analysis</div></article>
+<article class="card"><div class="stat">7 / 8</div><div class="statlabel">Constructs with reported good reliability; rationalization was the exception</div></article>
+</div></section>
+<section><h2>Research gap and questions</h2><p>Prior work had examined the introduction and enforcement of institutional AI policies, but less was known about how students perceive these policies and how those perceptions relate to opportunity, rationalization, academic pressure, and AI-giarism intention.</p>
+<div class="card"><h3>Three research questions</h3><ol>
+<li>How are policy clarity, detection and monitoring, and institutional support associated with opportunity, rationalization, and academic pressure?</li>
+<li>How are opportunity, rationalization, and academic pressure associated with AI-giarism intention?</li>
+<li>Do opportunity, rationalization, and academic pressure mediate the associations between institutional governance and AI-giarism intention, and does critical and ethical AI literacy moderate these associations?</li>
+</ol></div></section>
+<section><h2>Conceptual framework</h2><p class="muted">The study combined student-perceived institutional AI governance with the three components of the Fraud Triangle and considered critical and ethical AI literacy as a potential moderator.</p>
+<div class="framework">
+<div class="node"><strong>Institutional AI Governance</strong><span class="muted">Policy clarity<br>Detection &amp; monitoring<br>Institutional support</span></div>
+<div class="arrow">→</div>
+<div class="node"><strong>Fraud Triangle</strong><span class="muted">Opportunity<br>Rationalization<br>Academic pressure</span></div>
+</div>
+<div class="framework" style="margin-top:10px">
+<div class="node"><strong>Critical &amp; Ethical AI Literacy</strong><span class="muted">Potential moderator</span></div>
+<div class="arrow">↔</div>
+<div class="node"><strong>AI-Giarism Intention</strong><span class="muted">Intention to engage in unauthorized or insufficiently disclosed GenAI use that substantially shapes assessed academic work</span></div>
+<div class="node"><strong>Outcome</strong><span class="muted">Academic integrity-related intention</span></div>
+</div>
+</section>
+<section><h2>Methodology and my analytical work</h2><div class="grid">
+<article class="card"><h3>Data preparation</h3><p>Data cleaning and construct-level preparation in Stata using 308 valid responses, eight constructs, 33 items, and a five-point Likert scale.</p></article>
+<article class="card"><h3>Regression analysis</h3><p>Multiple and hierarchical regression to examine associations between governance dimensions, Fraud Triangle mechanisms, and AI-giarism intention.</p></article>
+<article class="card"><h3>Mediation and moderation</h3><p>Bootstrap mediation analysis with 10,000 resamples and moderation analysis involving critical and ethical AI literacy.</p></article>
+<article class="card"><h3>Robustness and measurement</h3><p>HC3 heteroskedasticity-robust standard errors and construct reliability assessment, with explicit attention to weak measurement where present.</p></article>
+</div></section>
+<section><h2>Selected hypothesis-testing results</h2><p class="muted">The table reproduces selected standardized coefficients and p-values shown in the project poster. “Supported” follows the significance thresholds reported there.</p>
+<div class="tablewrap"><table><thead><tr><th>Hypothesis path</th><th>Std. beta</th><th>p-value</th><th>Poster outcome</th></tr></thead><tbody>
+<tr><td>Policy clarity → Opportunity</td><td>0.216</td><td>0.066</td><td class="status yes">Supported (p &lt; .10)</td></tr>
+<tr><td>Tech detection → Opportunity</td><td>0.082</td><td>0.441</td><td class="status no">Not supported</td></tr>
+<tr><td>Institutional support → Opportunity</td><td>-0.021</td><td>0.840</td><td class="status no">Not supported</td></tr>
+<tr><td>Policy clarity → Academic pressure</td><td>0.079</td><td>0.467</td><td class="status no">Not supported</td></tr>
+<tr><td>Tech detection → Academic pressure</td><td>0.175</td><td>0.078</td><td class="status yes">Supported (p &lt; .10)</td></tr>
+<tr><td>Institutional support → Academic pressure</td><td>0.218</td><td>0.022</td><td class="status yes">Supported (p &lt; .05)</td></tr>
+<tr><td>Opportunity → AI-giarism intention</td><td>0.170</td><td>0.005</td><td class="status yes">Supported (p &lt; .01)</td></tr>
+<tr><td>Rationalization → AI-giarism intention</td><td>0.213</td><td>0.001</td><td class="status yes">Supported (p &lt; .01)</td></tr>
+<tr><td>Academic pressure → AI-giarism intention</td><td>0.539</td><td>&lt; .001</td><td class="status yes">Supported (p &lt; .001)</td></tr>
+<tr><td>Pressure × AI literacy → AI-giarism intention</td><td>0.154</td><td>0.007</td><td class="status yes">Supported (p &lt; .01)</td></tr>
+<tr><td>Opportunity × AI literacy → AI-giarism intention</td><td>-0.015</td><td>0.755</td><td class="status no">Not supported</td></tr>
+<tr><td>Rationalization × AI literacy → AI-giarism intention</td><td>0.083</td><td>0.136</td><td class="status no">Not supported</td></tr>
+</tbody></table></div>
+<p class="note">The poster also reports that none of the three governance dimensions significantly predicted rationalization. The selected table above focuses on the most interpretable paths and is not a substitute for the full regression output.</p>
+</section>
+<section><h2>Interpretation</h2><div class="grid">
+<article class="card"><h3>Governance effects were heterogeneous</h3><p>Only policy clarity showed a supported association with perceived opportunity at the poster's p &lt; .10 threshold. Detection and institutional support did not show supported opportunity paths.</p></article>
+<article class="card"><h3>Academic pressure was the clearest pathway</h3><p>Academic pressure had the largest reported standardized association with AI-giarism intention (β = 0.539, p &lt; .001), making it the most prominent correlate in the final model.</p></article>
+<article class="card"><h3>AI literacy moderation was selective</h3><p>The interaction involving academic pressure was supported, while the opportunity and rationalization interactions were not. This does not support a blanket claim that AI literacy moderates every pathway.</p></article>
+<article class="card"><h3>Formal rules are not the whole story</h3><p>The results suggest that policy signals, perceived opportunity, and academic pressure operate differently. The poster recommends combining policy clarity with pressure management and embedded ethical education.</p></article>
+</div></section>
+<section><h2>Measurement limitations and research integrity</h2><div class="caution"><strong>Important measurement caveat:</strong> The rationalization scale had low reliability (Cronbach's alpha = 0.334). The poster reports good reliability for the other seven constructs (α = 0.830–0.885). Findings involving rationalization therefore require particularly cautious interpretation.</div>
+<ul>
+<li>The study used cross-sectional survey data, so reported relationships are associations and should not be interpreted as causal effects.</li>
+<li>Self-reported perceptions and intentions do not directly establish actual misconduct behaviour.</li>
+<li>The original respondent-level data, questionnaire records, and unpublished participant information are not included in this public portfolio.</li>
+</ul></section>
+<section><h2>My contribution</h2><div class="role"><p><strong>Team role: Team Leader and lead for data cleaning, statistical analysis, and results synthesis.</strong></p><ul>
+<li>Prepared and cleaned the survey data for quantitative analysis.</li>
+<li>Conducted Stata-based statistical analyses for the research questions and hypotheses.</li>
+<li>Consolidated and interpreted the regression and hypothesis-testing results.</li>
+<li>Contributed to translating statistical findings into research discussion and practical implications.</li>
+</ul><p class="muted">The study was conducted as a team research project. This description identifies my analytical responsibilities and does not claim sole authorship of the entire study.</p></div></section>
+<section><h2>Practical implications</h2><ul>
+<li>Prioritize clear institutional AI-use policies rather than relying solely on detection tools.</li>
+<li>Pair AI support resources with reasonable academic expectations and pressure-management support.</li>
+<li>Embed ethical reasoning and academic-integrity considerations into AI literacy education.</li>
+<li>Retain teacher review and human judgment when interpreting AI-related academic work.</li>
+</ul></section>
+<footer><a href="./">← Return to Sivan Bu's portfolio</a> · <a href="https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/surf-ai-governance">SURF project repository</a></footer>
+</main></body></html>
