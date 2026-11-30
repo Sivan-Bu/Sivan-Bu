@@ -5,6 +5,8 @@
 **Role:** Team leader responsible for data cleaning, statistical analysis, and results synthesis  
 **Sample:** 308 valid university-student responses
 
+**Detailed case study:** [Read the SURF research case study](https://sivan-bu.github.io/Sivan-Bu/surf-research.html)
+
 ## Research focus
 
 The project examined how student-perceived institutional generative-AI governance relates to opportunity, rationalization, academic pressure, and intentions to engage in AI-related academic misconduct.
