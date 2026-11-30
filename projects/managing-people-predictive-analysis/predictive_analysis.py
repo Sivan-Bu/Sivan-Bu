@@ -1,7 +1,7 @@
 """SMO307 predictive analysis: work arrangements, collaboration and outcomes.
 
 Provide authorized input files locally; this repository does not include employee
-records or Stata bootstrap draws. See README.md for methodology and limitations.
+records. See README.md for methodology and limitations.
 """
 from pathlib import Path
 import argparse
@@ -36,8 +36,9 @@ def main():
     missing_columns = sorted(required_columns.difference(data.columns))
     if missing_columns:
         raise ValueError(f"Employee workbook is missing required columns: {missing_columns}")
-    if len(data) != 800:
-        raise ValueError(f"Expected 800 employee observations; received {len(data)}.")
+    n = len(data)
+    if n != 800:
+        raise ValueError(f"Expected 800 employee observations; received {n}.")
     if data["Employee_ID"].isna().any() or not data["Employee_ID"].is_unique:
         raise ValueError("Employee_ID must be present and unique in the input workbook.")
 
