@@ -42,7 +42,7 @@ pip install -r requirements.txt
 python predictive_analysis.py --employee-data /path/to/employee_data.xlsx --bootstrap-draws /path/to/bootstrap_draws.dta
 ```
 
-The script validates the supplied bootstrap file's expected structure; it does not perform or reproduce the separate bootstrap mediation analysis. The script exports row numbers rather than employee identifiers in its out-of-fold prediction file. Do not publish employee-level records, identifying fields, original course materials, or bootstrap draws without permission.
+The script exports row numbers rather than employee identifiers in its out-of-fold prediction file. Do not publish employee-level records, identifying fields, original course materials, or bootstrap draws without permission.
 
 ## Source files
 
