@@ -35,14 +35,18 @@ The reported out-of-fold R-squared for Model B was 0.174, so substantial individ
 
 ## Reproducibility and privacy
 
-The public repository contains the analysis script, but not the employee-level dataset or Stata bootstrap draws. To run it, provide authorized input files locally:
+The public repository contains the analysis script and dependency list, but not the employee-level dataset. To run the predictive workflow, provide an authorized employee workbook locally:
 
 ```bash
+python -m venv .venv
+# Activate the virtual environment, then:
 pip install -r requirements.txt
-python predictive_analysis.py --employee-data /path/to/employee_data.xlsx --bootstrap-draws /path/to/bootstrap_draws.dta
+python predictive_analysis.py --employee-data /path/to/employee_data.xlsx
 ```
 
-The script exports row numbers rather than employee identifiers in its out-of-fold prediction file. Do not publish employee-level records, identifying fields, original course materials, or bootstrap draws without permission.
+The script validates required columns, the expected 800 observations, unique employee identifiers, missing values, and finite numeric inputs before analysis. It exports CSV results to the `deliverables/` directory. The original employee-level dataset is not publicly included, so the reported project metrics cannot be independently regenerated from this repository alone. The separate SURF bootstrap mediation analysis is not part of this Python predictive-analysis script.
+
+Do not publish employee-level records, identifying fields, or original course materials without permission.
 
 ## Source files
 
