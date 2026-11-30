@@ -22,7 +22,7 @@ An AI-assisted classroom discussion and formative-feedback system developed for 
 ### 2. Predictive Analysis of Work Arrangements and Team Outcomes
 A Python predictive-analysis project using 800 employee observations.
 
-- Pandas, NumPy, Statsmodels, and Matplotlib.
+- Pandas, NumPy, and Statsmodels.
 - OLS-based predictive models and five-fold cross-validation.
 - Out-of-fold evaluation using MAE, RMSE, and R-squared.
 - Sensitivity analysis across 20 additional data partitions.
@@ -37,10 +37,17 @@ A Summer Undergraduate Research Fellowship investigating institutional generativ
 - Stata-based data cleaning and statistical analysis.
 - Multiple and hierarchical regression, moderation, and bootstrap mediation analysis.
 - Interpretation attentive to measurement reliability and cross-sectional limitations.
+- [SURF research case study](https://sivan-bu.github.io/Sivan-Bu/surf-research.html)
 - [View the research methodology](https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/surf-ai-governance)
 
 ### 4. COLMO Consumer Analytics
-A mixed-methods consumer research project on purchase intentions toward premium smart-home products, combining qualitative consumer research with quantitative analysis.
+A mixed-methods consumer research project on purchase intentions toward premium smart-home products. Semi-structured interviews and age-segmented focus groups informed variable selection for subsequent Stata quantitative analysis. I served as group leader and lead data analyst.
+
+- [COLMO research case study](https://sivan-bu.github.io/Sivan-Bu/colmo-analytics.html)
+
+## Technical Profile
+
+- [View my technical profile](https://sivan-bu.github.io/Sivan-Bu/technical-profile.html) — programming tools, quantitative methods, and applied AI development experience.
 
 ## Technical Skills
 
