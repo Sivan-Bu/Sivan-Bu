@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GroupMate AI | Sivan Bu</title>
+<meta name="description" content="GroupMate AI project case study: AI-assisted classroom discussion, case generation, formative feedback, and teacher oversight.">
+<style>
+:root{--ink:#182230;--muted:#5d6b7b;--line:#e4e9ef;--bg:#f6f8fb;--card:#fff;--accent:#365f91;--soft:#edf3f9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:auto;padding:44px 24px 76px}a{color:var(--accent)}.back{font-weight:650;text-decoration:none}.hero{padding:38px 0;border-bottom:1px solid var(--line)}.tag{color:var(--accent);font-size:.8rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,6vw,3.7rem);line-height:1.12;letter-spacing:-.04em;margin:12px 0}.lead{font-size:1.15rem;color:var(--muted);max-width:800px}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.links a{border:1px solid #cbd6e2;border-radius:8px;padding:9px 13px;text-decoration:none;background:white;font-weight:650}
+section{padding:30px 0 8px}h2{font-size:1.55rem;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:20px}.card p,.muted{color:var(--muted)}
+img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;margin:10px 0}.code{display:block;background:#eef3f8;border-radius:9px;padding:12px;overflow-wrap:anywhere;font-family:ui-monospace,monospace;font-size:.9rem}
+ul{padding-left:22px}li{margin:6px 0}footer{border-top:1px solid var(--line);padding-top:20px;margin-top:36px;color:var(--muted)}
+@media(max-width:680px){main{padding:28px 17px 56px}.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<a class="back" href="./">← Back to portfolio</a>
+<header class="hero"><div class="tag">AI application · IBSS AgentX</div><h1>GroupMate AI</h1>
+<p class="lead">An AI-assisted classroom discussion and formative-feedback application designed for case-based learning. Developed under my FYP supervisor's guidance; I led most of the product and technical work from concept and workflow design to agent configuration, interface development, integration, testing, and competition submission.</p>
+<div class="links">
+<a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0">Integrated application source</a>
+<a href="https://github.com/Sivan-Bu/GroupMate-AI_Design">Interactive design review</a>
+<a href="https://github.com/Sivan-Bu/GroupMate-AI_UI">UI prototype</a>
+</div></header>
+<section><h2>What I built</h2><div class="grid">
+<article class="card"><h3>Teacher preparation</h3><p>Teachers upload teaching materials, prepare activities, generate case scenarios with an LLM, review content, and publish classroom activities.</p></article>
+<article class="card"><h3>AI-supported discussion</h3><p>Students join a classroom using a group code and pseudonym, discuss the case, and interact with configured AI roles through a server-side workflow integration.</p></article>
+<article class="card"><h3>Evidence-based feedback</h3><p>Discussion contributions and reflections support formative-feedback drafts. The system retains source evidence and provides a teacher review step.</p></article>
+<article class="card"><h3>Human oversight</h3><p>Teachers can review and approve feedback before publication. AI-generated assessment is not automatically treated as a formal grade.</p></article>
+</div></section>
+<section><h2>Application interface</h2><p class="muted">Screenshots from the current v2.0 repository's local verification build. They illustrate the interface; they are not a live hosted application.</p>
+<h3>Teacher workspace</h3><img src="https://raw.githubusercontent.com/Sivan-Bu/Groupmate-UI_v2.0/main/docs/teacher-v2.png" alt="GroupMate AI teacher workspace">
+<h3>Teacher dashboard</h3><img src="https://raw.githubusercontent.com/Sivan-Bu/Groupmate-UI_v2.0/main/docs/dashboard-v2.png" alt="GroupMate AI teacher dashboard">
+<h3>Mobile layout</h3><img src="https://raw.githubusercontent.com/Sivan-Bu/Groupmate-UI_v2.0/main/docs/mobile-v2.png" alt="GroupMate AI mobile interface"></section>
+<section><h2>Technical architecture</h2><div class="grid">
+<article class="card"><h3>Backend</h3><p>Python application modules for classroom domain logic, session handling, orchestration, feedback, review, and HTTP routes.</p><a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0/tree/main/groupmate">Browse Python backend modules →</a></article>
+<article class="card"><h3>Frontend</h3><p>HTML, CSS, and JavaScript for the student classroom and teacher dashboard.</p><a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0/tree/main/static">Browse frontend files →</a></article>
+<article class="card"><h3>AI workflow</h3><p>Server-side XIPU workflow integration and role orchestration. Live AI calls require an approved workflow and server-side key.</p><a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0/blob/main/groupmate/xipu.py">View workflow client →</a></article>
+<article class="card"><h3>Testing</h3><p>The original submitted package had 99 passing automated tests. The current v2.0 repository verification record reports 101 Python tests passing, plus native contract/parity checks and local browser checks.</p><a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0/tree/main/tests">Browse automated tests →</a> · <a href="https://github.com/Sivan-Bu/Groupmate-UI_v2.0/blob/main/docs/VERIFICATION.md">Verification record →</a></article>
+</div></section>
+<section><h2>Development and verification boundaries</h2><ul>
+<li>I tested the LLM-powered case-generation workflow with an actual teaching case.</li>
+<li>The current repository's verification record describes local testing with a temporary classroom.</li>
+<li>Automated tests use fixtures for external workflow behavior; they do not certify production deployment or current remote XIPU service availability.</li>
+<li>The application requires a Python server; GitHub Pages hosts this project case-study page only and does not run the application backend.</li>
+</ul></section>
+<section><h2>My contribution</h2><p>Under my FYP supervisor's guidance on initial design direction and institutional AI-use requirements, I led most of the project's conceptualization, workflow design, AI-agent configuration, interface design, integration, testing, and competition preparation.</p><p class="muted">Competition outcome: pending official announcement.</p></section>
+<footer><a href="./">Return to Sivan Bu's portfolio</a> · <a href="https://www.linkedin.com/in/sivan-bu-b39908444/">LinkedIn</a></footer>
+</main></body></html>
