@@ -15,6 +15,9 @@ An AI-assisted classroom discussion and formative-feedback system developed for 
 - Multiple AI discussion roles and evidence-based formative feedback.
 - Teacher review and human oversight of AI-generated assessment.
 - The submitted project package included a Python backend and an automated test suite with 99 passing tests.
+- [Integrated application source and tests](https://github.com/Sivan-Bu/Groupmate-UI_v2.0)
+- [Interactive design evolution review](https://github.com/Sivan-Bu/GroupMate-AI_Design)
+- [Student and teacher UI prototype](https://github.com/Sivan-Bu/GroupMate-AI_UI)
 
 ### 2. Predictive Analysis of Work Arrangements and Team Outcomes
 A Python predictive-analysis project using 800 employee observations.
@@ -23,6 +26,7 @@ A Python predictive-analysis project using 800 employee observations.
 - OLS-based predictive models and five-fold cross-validation.
 - Out-of-fold evaluation using MAE, RMSE, and R-squared.
 - Sensitivity analysis across 20 additional data partitions.
+- [View the Python source and methodology](https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/managing-people-predictive-analysis)
 - The extended model reduced MAE from 0.901 to 0.848 in the reported evaluation.
 
 ### 3. SURF — Institutional AI Governance Research
@@ -32,6 +36,7 @@ A Summer Undergraduate Research Fellowship investigating institutional generativ
 - Stata-based data cleaning and statistical analysis.
 - Multiple and hierarchical regression, moderation, and bootstrap mediation analysis.
 - Interpretation attentive to measurement reliability and cross-sectional limitations.
+- [View the research methodology](https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/surf-ai-governance)
 
 ### 4. COLMO Consumer Analytics
 A mixed-methods consumer research project on purchase intentions toward premium smart-home products, combining qualitative consumer research with quantitative analysis.
