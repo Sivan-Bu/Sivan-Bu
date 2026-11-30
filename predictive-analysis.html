@@ -73,16 +73,16 @@ x_test = x_test.reindex(columns=x_train.columns, fill_value=0)</code></pre>
 </section>
 <section><h2>Reproducibility and data boundaries</h2>
 <ul>
-<li>The employee-level dataset and Stata bootstrap draws are not included in the public repository.</li>
-<li>Running the complete script requires authorized local copies of both input files.</li>
-<li>The script checks the expected dataset size, unique employee IDs, and bootstrap-draw structure before completing.</li>
+<li>The employee-level dataset is not included in the public repository.</li>
+<li>Running the script requires an authorized local copy of the employee workbook.</li>
+<li>The script checks required columns, the expected dataset size, unique employee IDs, missing values, and finite numeric inputs before analysis.</li>
+<li>The separate SURF bootstrap mediation analysis is not part of this Python predictive-analysis script.</li>
 <li>The analysis is a course-project predictive comparison, not evidence of causal effects or guaranteed future forecasting accuracy.</li>
 </ul>
 <pre><code>pip install -r requirements.txt
 
 python predictive_analysis.py \
-  --employee-data /path/to/employee_data.xlsx \
-  --bootstrap-draws /path/to/bootstrap_draws.dta</code></pre>
+  --employee-data /path/to/employee_data.xlsx</code></pre>
 </section>
 <section><h2>Tools and skills demonstrated</h2><div class="grid">
 <article class="card"><h3>Python data stack</h3><p>Pandas · NumPy · Statsmodels</p></article>
