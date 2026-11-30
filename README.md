@@ -4,7 +4,7 @@ Business Administration undergraduate at Xi'an Jiaotong-Liverpool University (XJ
 
 I work at the intersection of quantitative research and practical AI applications, translating real-world business and education challenges into analytical projects and working prototypes.
 
-**[View my project portfolio](https://sivan-bu.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/sivan-bu-b39908444/)**
+**[View my project portfolio](https://sivan-bu.github.io/Sivan-Bu/)** · **[LinkedIn](https://www.linkedin.com/in/sivan-bu-b39908444/)**
 
 ## Featured Projects
 
