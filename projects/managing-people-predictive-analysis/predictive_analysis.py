@@ -10,17 +10,46 @@ import pandas as pd
 import statsmodels.formula.api as smf
 
 def main():
-    p = argparse.ArgumentParser()
-    p.add_argument("--employee-data", required=True, help="Authorized employee .xlsx file")
-    p.add_argument("--bootstrap-draws", required=True, help="Authorized Stata .dta draws")
-    p.add_argument("--output-dir", default="deliverables")
+    """Run OLS estimation, five-fold out-of-fold evaluation, and split sensitivity."""
+    p = argparse.ArgumentParser(
+        description="Compare OLS-based predictive models for team outcome scores."
+    )
+    p.add_argument(
+        "--employee-data", required=True,
+        help="Path to the authorized employee-level Excel workbook."
+    )
+    p.add_argument(
+        "--output-dir", default="deliverables",
+        help="Directory for generated CSV outputs (default: deliverables)."
+    )
     args = p.parse_args()
 
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     data = pd.read_excel(args.employee_data)
-    n = len(data)
-    assert n == 800 and data.Employee_ID.is_unique
+
+    required_columns = {
+        "Employee_ID", "Remote_Work", "Department", "Age", "Gender",
+        "Education_Level", "Tenure_Years", "Team_Collaboration",
+        "Team_Outcome_Score"
+    }
+    missing_columns = sorted(required_columns.difference(data.columns))
+    if missing_columns:
+        raise ValueError(f"Employee workbook is missing required columns: {missing_columns}")
+    if len(data) != 800:
+        raise ValueError(f"Expected 800 employee observations; received {len(data)}.")
+    if data["Employee_ID"].isna().any() or not data["Employee_ID"].is_unique:
+        raise ValueError("Employee_ID must be present and unique in the input workbook.")
+
+    analysis_columns = sorted(required_columns - {"Employee_ID"})
+    if data[analysis_columns].isna().any().any():
+        missing = data[analysis_columns].columns[data[analysis_columns].isna().any()].tolist()
+        raise ValueError(f"Missing values found in analysis columns: {missing}")
+    numeric_columns = ["Age", "Tenure_Years", "Team_Collaboration", "Team_Outcome_Score"]
+    for col in numeric_columns:
+        data[col] = pd.to_numeric(data[col], errors="raise")
+    if not np.isfinite(data[numeric_columns].to_numpy(dtype=float)).all():
+        raise ValueError("Numeric analysis columns must contain only finite values.")
 
     collaboration, outcome = "Team_Collaboration", "Team_Outcome_Score"
     work = "C(Remote_Work, Treatment(reference=1))"
@@ -106,16 +135,10 @@ def main():
         }})
     pd.DataFrame(sensitivity).to_csv(out / "sensitivity_20_splits.csv", index=False)
 
-    # Bootstrap file is read only for the associated mediation analysis;
-    # raw draws are not exported to this public project.
-    draws = pd.read_stata(args.bootstrap_draws)
-    if draws.shape != (5000, 9) or draws.isna().any().any():
-        raise ValueError("Unexpected bootstrap draw structure")
     print(results.to_string())
     print("Model B MAE reduction vs Model A:",
           100 * (results.loc["Model A", "MAE"] - results.loc["Model B", "MAE"])
           / results.loc["Model A", "MAE"], "%")
-    print("Bootstrap draws validated:", len(draws))
 
 if __name__ == "__main__":
     main()
