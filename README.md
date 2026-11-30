@@ -52,7 +52,7 @@ A mixed-methods consumer research project on purchase intentions toward premium 
 ## Technical Skills
 
 - **Programming & statistical tools:** Python, Stata, SPSS
-- **Python libraries:** Pandas, NumPy, Statsmodels, Matplotlib
+- **Python libraries:** Pandas, NumPy, Statsmodels
 - **Methods:** Data cleaning, OLS regression, hierarchical regression, bootstrap mediation, moderation, cross-validation, MAE, RMSE
 - **AI applications:** LLM integration, AI-agent configuration, workflow orchestration, human-in-the-loop design
 
