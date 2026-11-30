@@ -1,0 +1,14 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local input data — never commit employee-level records
+*.xlsx
+*.xls
+*.csv
+*.dta
+
+# Generated analysis outputs
+deliverables/
