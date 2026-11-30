@@ -26,8 +26,9 @@ A Python predictive-analysis project using 800 employee observations.
 - OLS-based predictive models and five-fold cross-validation.
 - Out-of-fold evaluation using MAE, RMSE, and R-squared.
 - Sensitivity analysis across 20 additional data partitions.
+- [Technical case study and methodology](https://sivan-bu.github.io/Sivan-Bu/predictive-analysis.html)
 - [View the Python source and methodology](https://github.com/Sivan-Bu/Sivan-Bu/tree/main/projects/managing-people-predictive-analysis)
-- The extended model reduced MAE from 0.901 to 0.848 in the reported evaluation.
+- The extended model reduced MAE from 0.901 to 0.848 in the reported evaluation; reported Model B out-of-fold R-squared was 0.174. The employee-level dataset is not publicly included, so the reported metrics cannot be independently regenerated from this repository alone.
 
 ### 3. SURF — Institutional AI Governance Research
 A Summer Undergraduate Research Fellowship investigating institutional generative-AI governance and students' intentions to misuse AI.
