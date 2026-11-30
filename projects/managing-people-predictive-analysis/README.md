@@ -11,38 +11,44 @@ Compare the out-of-sample predictive performance of two OLS-based models for tea
 - **Model A:** work arrangement plus department, age, gender, education level, and tenure.
 - **Model B:** Model A plus team collaboration.
 
-## Methods
+## Methods implemented in the public Python script
 
-- Data processing and categorical feature encoding with Pandas.
-- Numerical computation with NumPy.
-- OLS regression and statistical summaries with Statsmodels.
-- Five-fold cross-validation using identical folds for model comparison.
-- Fold-specific categorical encoding and coefficient estimation to avoid data leakage.
+- Data loading and validation with Pandas.
+- Categorical feature encoding and numerical computation with NumPy.
+- OLS regression and coefficient summaries with Statsmodels.
+- Five-fold cross-validation using the same fold assignments for both predictive models.
+- Fold-specific category encoding and coefficient estimation using training folds only.
 - Out-of-fold evaluation using MAE, RMSE, and out-of-fold R-squared.
-- Sensitivity analysis across 20 additional predefined partitions.
+- Sensitivity analysis across 20 additional predefined random partitions.
+- Export of coefficient summaries, prediction metrics, row-number-based out-of-fold predictions, and sensitivity results.
 
-## Reported results
+## Reported project results
 
 | Metric | Model A | Model B |
 |---|---:|---:|
 | MAE | 0.901 | 0.848 |
 | RMSE | 1.150 | 1.044 |
 
-The extended model reduced MAE by approximately 5.9% in the predefined five-fold evaluation. Across 20 additional partitions, Model B also produced lower MAE in each partition.
+The extended model reduced MAE by approximately 5.9% in the reported five-fold evaluation. Its RMSE was also lower. Across 20 additional partitions, Model B produced lower MAE in each partition.
 
-These are project-specific cross-validation results, not a claim of future forecasting accuracy or causal effect. The reported out-of-fold R-squared for Model B was 0.174, so substantial individual-level prediction error remained.
+The reported out-of-fold R-squared for Model B was 0.174, so substantial individual-level prediction error remained. These are project-specific cross-validation results, not a claim of future forecasting accuracy or a causal effect. The public repository does not contain the original dataset, so these reported metrics cannot be independently reproduced from the repository alone.
 
 ## Reproducibility and privacy
 
-The original employee dataset and Stata bootstrap files are not published. To run the analysis, provide authorized input files locally:
+The public repository contains the analysis script, but not the employee-level dataset or Stata bootstrap draws. To run it, provide authorized input files locally:
 
 ```bash
 pip install -r requirements.txt
 python predictive_analysis.py --employee-data /path/to/employee_data.xlsx --bootstrap-draws /path/to/bootstrap_draws.dta
 ```
 
-The sanitized script is planned for release after a final privacy and reproducibility review. Dataset access and original course materials remain subject to their respective permissions.
+The script validates the supplied bootstrap file's expected structure; it does not perform or reproduce the separate bootstrap mediation analysis. The script exports row numbers rather than employee identifiers in its out-of-fold prediction file. Do not publish employee-level records, identifying fields, original course materials, or bootstrap draws without permission.
 
-## Tools
+## Source files
 
-Python · Pandas · NumPy · Statsmodels · Matplotlib
+- [Python analysis script](predictive_analysis.py)
+- [Python dependencies](requirements.txt)
+
+## Tools used in the public script
+
+Python · Pandas · NumPy · Statsmodels
