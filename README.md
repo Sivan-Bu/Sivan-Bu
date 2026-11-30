@@ -1,53 +1,54 @@
 # Hi, I'm Sivan Bu
 
-I am a Business Administration undergraduate at Xi'an Jiaotong-Liverpool University (XJTLU), with a strong interest in data analytics, statistical modeling, machine learning, and responsible AI.
+Business Administration undergraduate at Xi'an Jiaotong-Liverpool University (XJTLU), interested in **data analytics, predictive modeling, machine learning, and responsible AI**.
 
-My academic and project experiences focus on connecting quantitative methods and computational technologies with real-world business and social challenges.
+I work at the intersection of quantitative research and practical AI applications, translating real-world business and education challenges into analytical projects and working prototypes.
 
-## Selected Projects
+**[View my project portfolio](https://sivan-bu.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/sivan-bu-b39908444/)**
 
-### GroupMate AI
-An AI-assisted classroom discussion and formative feedback system independently developed for the IBSS AgentX competition.
+## Featured Projects
 
-- Product conceptualization and system design
-- AI agent development and workflow orchestration
-- Multi-role interactions and evidence-based feedback
-- User interface design and human oversight
+### 1. GroupMate AI — AI-assisted classroom learning
+An AI-assisted classroom discussion and formative-feedback system developed for the IBSS AgentX competition under my FYP supervisor's guidance. I led most of the product and technical work, including concept development, workflow design, AI-agent configuration, interface development, integration, testing, and competition submission.
 
-### Predictive Analysis of Work Arrangements and Team Outcomes
-A Python-based predictive analysis using 800 employee observations.
+- LLM-powered case generation from teacher-provided teaching materials; tested with an actual teaching case.
+- Multiple AI discussion roles and evidence-based formative feedback.
+- Teacher review and human oversight of AI-generated assessment.
+- The submitted project package included a Python backend and an automated test suite with 99 passing tests.
 
-- Five-fold cross-validation
-- Out-of-sample model evaluation
-- MAE and RMSE comparison
-- Sensitivity analysis across multiple data partitions
+### 2. Predictive Analysis of Work Arrangements and Team Outcomes
+A Python predictive-analysis project using 800 employee observations.
 
-### SURF — Institutional AI Governance Research
-A quantitative research project investigating students' intentions to misuse generative AI.
+- Pandas, NumPy, Statsmodels, and Matplotlib.
+- OLS-based predictive models and five-fold cross-validation.
+- Out-of-fold evaluation using MAE, RMSE, and R-squared.
+- Sensitivity analysis across 20 additional data partitions.
+- The extended model reduced MAE from 0.901 to 0.848 in the reported evaluation.
 
-- Statistical analysis of 308 valid survey responses
-- Multiple and hierarchical regression
-- Bootstrap mediation and moderation analysis
-- Robust statistical inference
+### 3. SURF — Institutional AI Governance Research
+A Summer Undergraduate Research Fellowship investigating institutional generative-AI governance and students' intentions to misuse AI.
 
-### COLMO Consumer Analytics
-A mixed-methods consumer research project examining purchase intentions toward premium smart home products.
+- 308 valid survey responses, eight constructs, and 33 questionnaire items.
+- Stata-based data cleaning and statistical analysis.
+- Multiple and hierarchical regression, moderation, and bootstrap mediation analysis.
+- Interpretation attentive to measurement reliability and cross-sectional limitations.
+
+### 4. COLMO Consumer Analytics
+A mixed-methods consumer research project on purchase intentions toward premium smart-home products, combining qualitative consumer research with quantitative analysis.
 
 ## Technical Skills
 
-- **Programming and Statistical Tools:** Python, Stata, SPSS
-- **Data Analytics:** Data cleaning, regression analysis, statistical inference, predictive modeling
-- **Model Evaluation:** Cross-validation, sensitivity analysis, MAE and RMSE
-- **AI Applications:** AI agent development, workflow design, human-centered AI
+- **Programming & statistical tools:** Python, Stata, SPSS
+- **Python libraries:** Pandas, NumPy, Statsmodels, Matplotlib
+- **Methods:** Data cleaning, OLS regression, hierarchical regression, bootstrap mediation, moderation, cross-validation, MAE, RMSE
+- **AI applications:** LLM integration, AI-agent configuration, workflow orchestration, human-in-the-loop design
 
 ## Research Interests
 
-- Applied Machine Learning
-- Predictive Analytics
-- Responsible AI
-- Human-AI Interaction
-- Data-Driven Decision-Making
+Applied Machine Learning · Predictive Analytics · Responsible AI · Human-AI Interaction · Data-Driven Decision-Making
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/sivan-bu-b39908444/)
+- **LinkedIn:** https://www.linkedin.com/in/sivan-bu-b39908444/
+- **GitHub:** https://github.com/Sivan-Bu
+
